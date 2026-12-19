@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-19T14:35:40.001164+00:00",
+  "checked_at": "2026-12-19T18:47:39.693177+00:00",
   "components": {
     "Claude Code": "operational",
-    "claude.ai": "operational"
+    "claude.ai": "degraded_performance"
   },
   "keyword_incidents": {
     "Claude Design": []
